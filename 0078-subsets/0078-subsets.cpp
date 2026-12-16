@@ -1,19 +1,18 @@
-#include<math.h>
 class Solution {
 public:
     vector<vector<int>> subsets(vector<int>& nums) {
+        int n=nums.size();
         vector<vector<int>>ans;
-        for(int num=0;num<pow(2,nums.size());num++){
-            vector<int>subset;
-
-        for(int i=0;i<nums.size();i++){
-            if(num & (1<<i)){
-                subset.push_back({nums[i]});
+        for(int i=0;i<(1<<n);i++){
+            vector<int>temp;
+            for(int j=0;j<n;j++){
+                if(i&(1<<j)){
+                    temp.push_back(nums[j]);
+                }
             }
+            ans.push_back (temp);
         }
-            ans.push_back(subset);
-        }
-        return ans;
 
+        return ans;
     }
 };
