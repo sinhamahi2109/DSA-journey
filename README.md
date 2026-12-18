@@ -48,6 +48,7 @@ Patterns/
 | [0090-subsets-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/sinhamahi2109/DSA-journey/tree/master/0128-longest-consecutive-sequence) |
+| [0137-single-number-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/sinhamahi2109/DSA-journey/tree/master/0162-find-peak-element) |
 | [0204-count-primes](https://github.com/sinhamahi2109/DSA-journey/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0215-kth-largest-element-in-an-array) |
@@ -294,6 +295,7 @@ Patterns/
 | [0067-add-binary](https://github.com/sinhamahi2109/DSA-journey/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/sinhamahi2109/DSA-journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0090-subsets-ii) |
+| [0137-single-number-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/sinhamahi2109/DSA-journey/tree/master/0231-power-of-two) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sinhamahi2109/DSA-journey/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Enumeration
