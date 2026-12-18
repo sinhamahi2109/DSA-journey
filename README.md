@@ -54,6 +54,7 @@ Patterns/
 | [0215-kth-largest-element-in-an-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0229-majority-element-ii) |
+| [0260-single-number-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0260-single-number-iii) |
 | [0410-split-array-largest-sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sinhamahi2109/DSA-journey/tree/master/0560-subarray-sum-equals-k) |
@@ -297,6 +298,7 @@ Patterns/
 | [0090-subsets-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/sinhamahi2109/DSA-journey/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0260-single-number-iii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sinhamahi2109/DSA-journey/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Enumeration
 |  |
