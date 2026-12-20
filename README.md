@@ -189,6 +189,7 @@ Patterns/
 | [0020-valid-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/sinhamahi2109/DSA-journey/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sinhamahi2109/DSA-journey/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -325,10 +326,12 @@ Patterns/
 | ------- |
 | [0155-min-stack](https://github.com/sinhamahi2109/DSA-journey/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
 ## Quickselect
 |  |
 | ------- |
