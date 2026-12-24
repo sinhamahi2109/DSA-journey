@@ -2,20 +2,21 @@ class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
         vector<int>ans;
+        unordered_map<int,int> mp;
+        stack<int>st;
+        int n=nums2.size();
         
-        for(auto it:nums1){
-            int i = find(nums2.begin(), nums2.end(), it) - nums2.begin();
-            int greater=-1;
-            for(int j=i+1;j<nums2.size();j++){
-                if(nums2[j]>it){
-                    greater=nums2[j];
-                    break;
-                }
-            }    
-            ans.push_back(greater);
-            
+        for(int i=n-1;i>=0;i--){
+            while(!st.empty()&&st.top()<=nums2[i]){
+                st.pop();
+            }
+            if(st.empty())mp[nums2[i]]=-1;
+            else mp[nums2[i]]=st.top();
+            st.push(nums2[i]);
 
-        
+        }
+        for(auto it:nums1){
+            ans.push_back(mp[it]);
         }
         return ans;
     }
