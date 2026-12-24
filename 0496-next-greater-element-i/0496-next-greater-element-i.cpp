@@ -1,23 +1,33 @@
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        vector<int>ans;
         unordered_map<int,int> mp;
-        stack<int>st;
-        int n=nums2.size();
-        
-        for(int i=n-1;i>=0;i--){
-            while(!st.empty()&&st.top()<=nums2[i]){
+        stack<int> st;
+
+        // Find NGE for every element in nums2
+        for(int x : nums2) {
+
+            while(!st.empty() && st.top() < x) {
+                mp[st.top()] = x;
                 st.pop();
             }
-            if(st.empty())mp[nums2[i]]=-1;
-            else mp[nums2[i]]=st.top();
-            st.push(nums2[i]);
 
+            st.push(x);
         }
-        for(auto it:nums1){
-            ans.push_back(mp[it]);
+
+        // Remaining elements have no NGE
+        while(!st.empty()) {
+            mp[st.top()] = -1;
+            st.pop();
         }
+
+        // Get answers for nums1
+        vector<int> ans;
+
+        for(int x : nums1) {
+            ans.push_back(mp[x]);
+        }
+
         return ans;
     }
 };
