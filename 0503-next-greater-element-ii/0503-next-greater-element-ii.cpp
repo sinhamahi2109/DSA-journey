@@ -8,8 +8,9 @@ public:
             
             int greater=-1;
             for(int j=i+1;j<i+nums.size();j++){
-                if(nums2[j]>nums[i]){
-                    greater=nums2[j];
+                int ind=j%nums.size();
+                if(nums2[ind]>nums[i]){
+                    greater=nums2[ind];
                     break;
                 }
             }    
