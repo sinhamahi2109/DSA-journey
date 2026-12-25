@@ -45,6 +45,7 @@ Patterns/
 | [0073-set-matrix-zeroes](https://github.com/sinhamahi2109/DSA-journey/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/sinhamahi2109/DSA-journey/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sinhamahi2109/DSA-journey/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/sinhamahi2109/DSA-journey/tree/master/0128-longest-consecutive-sequence) |
@@ -148,6 +149,7 @@ Patterns/
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sinhamahi2109/DSA-journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/sinhamahi2109/DSA-journey/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/sinhamahi2109/DSA-journey/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/sinhamahi2109/DSA-journey/tree/master/0148-sort-list) |
@@ -227,6 +229,7 @@ Patterns/
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/sinhamahi2109/DSA-journey/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0229-majority-element-ii) |
