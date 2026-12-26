@@ -39,6 +39,7 @@ Patterns/
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sinhamahi2109/DSA-journey/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/sinhamahi2109/DSA-journey/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sinhamahi2109/DSA-journey/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/sinhamahi2109/DSA-journey/tree/master/0066-plus-one) |
@@ -148,6 +149,7 @@ Patterns/
 | [0027-remove-element](https://github.com/sinhamahi2109/DSA-journey/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sinhamahi2109/DSA-journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/sinhamahi2109/DSA-journey/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/sinhamahi2109/DSA-journey/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0141-linked-list-cycle) |
@@ -162,6 +164,7 @@ Patterns/
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0118-pascals-triangle) |
 | [0131-palindrome-partitioning](https://github.com/sinhamahi2109/DSA-journey/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0410-split-array-largest-sum) |
@@ -200,6 +203,7 @@ Patterns/
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/sinhamahi2109/DSA-journey/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
@@ -387,6 +391,7 @@ Patterns/
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/sinhamahi2109/DSA-journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
