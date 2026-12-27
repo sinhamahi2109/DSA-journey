@@ -1,7 +1,7 @@
 class Solution {
 public:
     int trap(vector<int>& height) {
-        int lMax,rMax,tot=0;
+        int lMax=0,rMax=0,tot=0;
         int n=height.size();
         int l=0;
         int r=n-1;
