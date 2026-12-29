@@ -46,6 +46,7 @@ Patterns/
 | [0073-set-matrix-zeroes](https://github.com/sinhamahi2109/DSA-journey/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/sinhamahi2109/DSA-journey/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sinhamahi2109/DSA-journey/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sinhamahi2109/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0118-pascals-triangle) |
@@ -211,6 +212,7 @@ Patterns/
 | ------- |
 | [0020-valid-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sinhamahi2109/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/sinhamahi2109/DSA-journey/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
@@ -403,9 +405,14 @@ Patterns/
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sinhamahi2109/DSA-journey/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sinhamahi2109/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/sinhamahi2109/DSA-journey/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sinhamahi2109/DSA-journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/sinhamahi2109/DSA-journey/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/sinhamahi2109/DSA-journey/tree/master/2104-sum-of-subarray-ranges) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/sinhamahi2109/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
