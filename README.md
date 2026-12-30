@@ -57,6 +57,7 @@ Patterns/
 | [0204-count-primes](https://github.com/sinhamahi2109/DSA-journey/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0216-combination-sum-iii) |
+| [0221-maximal-square](https://github.com/sinhamahi2109/DSA-journey/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0229-majority-element-ii) |
 | [0260-single-number-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0260-single-number-iii) |
 | [0410-split-array-largest-sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0410-split-array-largest-sum) |
@@ -102,6 +103,7 @@ Patterns/
 | [0073-set-matrix-zeroes](https://github.com/sinhamahi2109/DSA-journey/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/sinhamahi2109/DSA-journey/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0085-maximal-rectangle) |
+| [0221-maximal-square](https://github.com/sinhamahi2109/DSA-journey/tree/master/0221-maximal-square) |
 ## Math
 |  |
 | ------- |
@@ -175,6 +177,7 @@ Patterns/
 | [0085-maximal-rectangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/sinhamahi2109/DSA-journey/tree/master/0118-pascals-triangle) |
 | [0131-palindrome-partitioning](https://github.com/sinhamahi2109/DSA-journey/tree/master/0131-palindrome-partitioning) |
+| [0221-maximal-square](https://github.com/sinhamahi2109/DSA-journey/tree/master/0221-maximal-square) |
 | [0410-split-array-largest-sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0410-split-array-largest-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/sinhamahi2109/DSA-journey/tree/master/0907-sum-of-subarray-minimums) |
 ## Greedy
