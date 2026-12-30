@@ -59,6 +59,7 @@ Patterns/
 | [0216-combination-sum-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0216-combination-sum-iii) |
 | [0221-maximal-square](https://github.com/sinhamahi2109/DSA-journey/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0229-majority-element-ii) |
+| [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0260-single-number-iii) |
 | [0410-split-array-largest-sum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/sinhamahi2109/DSA-journey/tree/master/0496-next-greater-element-i) |
@@ -264,6 +265,7 @@ Patterns/
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sinhamahi2109/DSA-journey/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sinhamahi2109/DSA-journey/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
 | [0451-sort-characters-by-frequency](https://github.com/sinhamahi2109/DSA-journey/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
@@ -374,6 +376,7 @@ Patterns/
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
 ## Quickselect
 |  |
 | ------- |
@@ -423,4 +426,13 @@ Patterns/
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sinhamahi2109/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
