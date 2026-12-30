@@ -229,6 +229,7 @@ Patterns/
 | [0496-next-greater-element-i](https://github.com/sinhamahi2109/DSA-journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/sinhamahi2109/DSA-journey/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/sinhamahi2109/DSA-journey/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/sinhamahi2109/DSA-journey/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sinhamahi2109/DSA-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -371,6 +372,7 @@ Patterns/
 | [0155-min-stack](https://github.com/sinhamahi2109/DSA-journey/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sinhamahi2109/DSA-journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sinhamahi2109/DSA-journey/tree/master/0232-implement-queue-using-stacks) |
+| [0901-online-stock-span](https://github.com/sinhamahi2109/DSA-journey/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -420,6 +422,7 @@ Patterns/
 | [0402-remove-k-digits](https://github.com/sinhamahi2109/DSA-journey/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/sinhamahi2109/DSA-journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sinhamahi2109/DSA-journey/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/sinhamahi2109/DSA-journey/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/sinhamahi2109/DSA-journey/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/sinhamahi2109/DSA-journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Range Minimum/Maximum Query
@@ -435,4 +438,8 @@ Patterns/
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sinhamahi2109/DSA-journey/tree/master/0239-sliding-window-maximum) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/sinhamahi2109/DSA-journey/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
