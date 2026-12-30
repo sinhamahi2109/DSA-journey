@@ -31,18 +31,19 @@ public:
         int m=matrix[0].size();
         if(matrix.empty())return 0;
         int maxArea=0;
-        vector<vector<int>>pSum(n, vector<int>(m, 0));
-        for(int j=0;j<m;j++){
-            int sum=0;
-            for(int i=0;i<n;i++){
-                
-                if(matrix[i][j]=='1')sum++;
-                else if (matrix[i][j]=='0')sum=0;
-                pSum[i][j]=sum;
-            }
-        }
-        for (int i=0;i<n;i++){
-           maxArea=max(maxArea,largestRectangleArea(pSum[i]));
+        vector<int> height(m, 0);
+
+for(int i = 0; i < n; i++) {
+
+    for(int j = 0; j < m; j++) {
+
+        if(matrix[i][j] == '1')
+            height[j]++;
+        else
+            height[j] = 0;
+    }
+
+    maxArea = max(maxArea, largestRectangleArea(height));
 
         }
         return maxArea;
